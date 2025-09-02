@@ -1,0 +1,1 @@
+export { themeCommand } from "./theme";
